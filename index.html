@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <header class="site-header">
+        <a class="logo" href="#top">My Portfolio</a>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+                <h1>Hi, I am <span>Your Name</span></h1>
+                <h2 class="animated-role">Full Stack Developer</h2>
+                <p>I build simple, creative and responsive websites using modern web technologies.</p>
+                <a class="primary-button" href="#projects">View My Work</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://i.pravatar.cc/400?img=12" alt="Profile photo">
+            </div>
+        </section>
+        <section class="section about" id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! My name is Your Name. I am learning web development and enjoy
+                creating websites. I am improving my skills in HTML, CSS and JavaScript.
+                This portfolio shows some of my skills and practice projects.
+            </p>
+        </section>
+        <section class="section" id="skills">
+            <h2>My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card"><h3>HTML</h3><p>Beginner</p></div>
+                <div class="skill-card"><h3>CSS</h3><p>Beginner</p></div>
+                <div class="skill-card"><h3>JavaScript</h3><p>Learning</p></div>
+                <div class="skill-card"><h3>Responsive Design</h3><p>Learning</p></div>
+                <div class="skill-card"><h3>Flexbox</h3><p>Learning</p></div>
+                <div class="skill-card"><h3>CSS Grid</h3><p>Learning</p></div>
+            </div>
+        </section>
+        <section class="section" id="projects">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>Project 1</h3>
+                    <p>A simple personal webpage made using HTML and CSS.</p>
+                    <a href="#contact">Learn More</a>
+                </article>
+                <article class="project-card">
+                    <h3>Project 2</h3>
+                    <p>A responsive portfolio layout using Flexbox and CSS Grid.</p>
+                    <a href="#contact">Learn More</a>
+                </article>
+                <article class="project-card">
+                    <h3>Project 3</h3>
+                    <p>A beginner project to practise responsive web design.</p>
+                    <a href="#contact">Learn More</a>
+                </article>
+            </div>
+        </section>
+        <section class="section contact" id="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5"
+                          placeholder="Write your message" required></textarea>
+
+                <button type="submit">Send Message</button>
+                <p class="form-note">This sample form is for design practice and does not send messages.</p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Your Name. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </footer>
+    <a class="back-to-top" href="#top">↑ Back to Top</a>
+</body>
+</html>
